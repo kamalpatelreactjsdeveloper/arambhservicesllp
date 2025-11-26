@@ -1,0 +1,10 @@
+/* replaces pt-20 */
+.app-content {
+  padding-top: 80px; /* same as Tailwind pt-20 */
+}
+
+/* replaces p-10 + text-2xl */
+.page-wrapper {
+  padding: 40px;     /* same as Tailwind p-10 */
+  font-size: 1.5rem; /* same as Tailwind text-2xl */
+}

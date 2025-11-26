@@ -1,0 +1,302 @@
+/* ------------------ GLOBAL ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.homepage {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+/* ------------------ HERO SECTION ------------------ */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  margin: auto;
+  text-align: center;
+}
+
+.hero-p {
+  margin-top: 25px;
+  margin-bottom: 35px;
+}
+
+
+.hero-content h1 {
+  font-size: 90px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: white;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.4;
+  color: white;
+}
+
+.hero-button {
+  padding: 15px 32px;
+  background: #bd9130;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.hero-button:hover {
+  background: #ff6a00;
+}
+
+/* ------------------ STATS ------------------ */
+.stats-section {
+  padding: 50px 0;
+  background: #f7f7f7;
+}
+
+.stats-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.stat-item h2 {
+  text-align: center;
+  font-size: 48px;
+  color: #bd9130;
+  font-weight: bold;
+}
+
+.stat-item p {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ------------------ SERVICES ------------------ */
+.services-section {
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.section-title {
+   font-family: 'Poppins';
+   font-weight: bold;
+  font-size: 52px;
+  color: #5c4822;
+}
+
+.section-subtitle {
+  max-width: 700px;
+  margin: auto;
+  font-size: 16px;
+  color: #555;
+  margin-top: 25px;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 230px;  /* adjust height as needed */
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Your gradient overlay div */
+.img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(28, 57, 142, 0) 0%,      /* transparent */
+    rgba(28, 57, 142, 0.7) 100%   /* #1c398e at 70% opacity */
+  );
+
+  z-index: 2;
+  pointer-events: none;
+}
+.service-content {
+  padding: 18px 20px;
+}
+
+.service-icon {
+  font-size: 22px;
+  color: #0056d6;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  color: #0044b2;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #444;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ------------------ ABOUT SECTION ------------------ */
+.about-section {
+  display: flex;
+  align-items: center;
+  padding: 70px 50px;
+  gap: 40px;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.about-left h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-left p {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #444;
+}
+
+.about-right img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 10px;
+}
+
+/* ------------------ VISION + MISSION ------------------ */
+.vm-section {
+  padding: 60px 50px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.vm-box {
+  width: 300px;
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+  background: #fff7ed;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.vm-icon {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.vm-box h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* ------------------ FOOTER ------------------ */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  background: #222;
+  color: white;
+}
+
+.footer-col {
+  max-width: 250px;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.footer-col p {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-col p:hover {
+  color: #ff9800;
+}
+
